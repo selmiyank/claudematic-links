@@ -1,0 +1,34 @@
+{
+  "_not": "GERÇEK affiliate linklerini buraya gir. Bu dosya değişince build_site.py --watch otomatik yeniden üretir ve push eder. Linkler kanalın DİLİNDE ve NİŞİNE uygun olmalı.",
+  "FLYNX": {
+    "youtube": "https://www.youtube.com/channel/UCMidZtrTEr1q8HDlkqRMtQA",
+    "linkler": [
+      {"ad": "ÖRNEK — AI writing tool", "url": "https://example.com/ref=flynx", "aciklama": "Draft scripts and emails 10x faster"},
+      {"ad": "ÖRNEK — Freelance invoicing app", "url": "https://example.com/ref=flynx2", "aciklama": "Get paid on time, every time"}
+    ]
+  },
+  "KRYNX": {
+    "youtube": "https://www.youtube.com/channel/UC9P4kYDS7O5Pj6RBTsygD8A",
+    "linkler": [
+      {"ad": "ÖRNEK — Regnskapsprogram", "url": "https://example.com/ref=krynx", "aciklama": "Enkelt regnskap for frilansere"}
+    ]
+  },
+  "VYNOX": {
+    "youtube": "https://www.youtube.com/channel/UCZLgvsQza6ScGlDl_DEEtnQ",
+    "linkler": [
+      {"ad": "ÖRNEK — Appli de budget", "url": "https://example.com/ref=vynox", "aciklama": "Suivez vos dépenses sans effort"}
+    ]
+  },
+  "ZYLUX": {
+    "youtube": "https://www.youtube.com/channel/UCkQpkn-JGeReXtCp32XCjXg",
+    "linkler": [
+      {"ad": "ÖRNEK — Investeringsplattform", "url": "https://example.com/ref=zylux", "aciklama": "Börja månadsspara automatiskt"}
+    ]
+  },
+  "PRYZM": {
+    "youtube": "https://www.youtube.com/channel/UCCduRi1b5KXj9UwLBSsdQcQ",
+    "linkler": [
+      {"ad": "ÖRNEK — Hypotheek vergelijker", "url": "https://example.com/ref=pryzm", "aciklama": "Vergelijk hypotheekrentes in 2 minuten"}
+    ]
+  }
+}
